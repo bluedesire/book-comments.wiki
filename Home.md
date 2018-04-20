@@ -7,10 +7,10 @@
 
 
 # wishlist
-黑天鹅：如何应对不可预知的未来
-日本蜡烛图技术
-1984
-用图表说话
-思考，快与慢
-软技能
-Asking the Right Questions
+- 黑天鹅：如何应对不可预知的未来
+- 日本蜡烛图技术
+- 1984
+- 用图表说话
+- 思考，快与慢
+- 软技能
+- Asking the Right Questions
